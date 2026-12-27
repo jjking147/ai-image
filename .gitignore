@@ -1,0 +1,25 @@
+# Added by code-review-graph
+.code-review-graph/
+
+# Build artifacts & local third-party binaries
+build/
+cpp/*/build/
+*.exe
+*.dll
+*.so
+*.a
+*.obj
+*.o
+*.pdb
+
+# Generated panorama outputs (large PNG/JPG artifacts)
+input/*/output/
+
+# Private raw monitor photos (transcribed into docs/AI重建项目Prompt.md)
+ai图像拼接融合/
+
+# Local OS / editor clutter
+.DS_Store
+Thumbs.db
+*.tmp
+*.log
